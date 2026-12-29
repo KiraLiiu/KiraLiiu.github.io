@@ -1,8 +1,8 @@
 # Newest first. The home page shows the top 10. Markdown links work in `text`.
+- when: Nov 2026
+  text: Gave a talk at [WPATH 2026](/talks/) on minority stress and mental health among transgender and gender-diverse people in China.
 - when: "2026"
   text: Started my Ph.D. in Biomedical Informatics at the University of Florida.
-- when: "2026"
-  text: Upcoming talk at [WPATH 2026](/talks/) on minority stress and mental health among transgender and gender-diverse people in China.
 - when: "2026"
   text: Poster accepted at [ISMB 2026](/research/#conference) on modeling dynamic metabolic states from longitudinal multi-omics.
 - when: Jun 2025

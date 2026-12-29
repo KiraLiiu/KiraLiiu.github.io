@@ -4,36 +4,43 @@
 # role:   optional highlight, e.g. "Co-first author" or "First author"
 # Optional: status, venue, award, links. † co-first author, * corresponding author.
 
+- title: Comparative Effectiveness of Combination Therapy with Pioglitazone and Semaglutide vs Monotherapy on Liver-related Outcomes in Patients with Type 2 Diabetes
+  authors: Liu, J., et al.
+  status: To be submitted
+  year: 2026
+  fields: [Epidemiology, Metabolism]
+  role: First author
+
 - title: "reDPC: Robust Clustering through Recurrent Density Peaks"
   authors: Liu, J., Xu, F., Amaral, L.*
-  status: Manuscript
+  status: Under review
   year: 2026
   fields: [Machine Learning]
   role: First author
 
 - title: Multimodal Deep Phenotyping of Opioid Use Disorder Using Electronic Health Records
   authors: Liu, J., et al.
-  status: Manuscript
+  status: Under review
   year: 2026
   fields: [Natural Language Processing, Machine Learning, Clinical Informatics, Mental Health]
   role: First author
 
 - title: Multi-omics Reveals Selective Mitochondrial Complex I Protein Loss and Ferroptosis-Associated Remodeling in Hyperoxic Acute Lung Injury
   authors: Liu, J., et al.
-  status: Manuscript
+  status: Under review
   year: 2026
   fields: [Computational Biology & Bioinformatics, Metabolism]
   role: First author
 
 - title: Epigenetic Memory of Acute Amino Acid Restriction Is Linked to Persistent Beneficial Metabolic States
   authors: Calubag, M., Liu, J., et al.
-  status: Manuscript
+  status: Under review
   year: 2026
   fields: [Computational Biology & Bioinformatics, Metabolism, Aging]
 
 - title: Octn2 Regulates Thermogenic Acylcarnitine Uptake in Brown Adipocytes
   authors: Walesewicz, H.†, Leach, C.†, Wu, F., Xu, S., Wade, G., James, I., Morhaus, M., Miles, H., Liu, J., et al.
-  status: Manuscript
+  status: Under review
   year: 2026
   fields: [Computational Biology & Bioinformatics, Metabolism]
 
