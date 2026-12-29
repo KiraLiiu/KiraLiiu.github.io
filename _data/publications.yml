@@ -1,13 +1,13 @@
 # Grouped by `year` on the Research page (newest first). Conference talks & posters live in conferences.yml.
-# fields: any of Machine Learning, Natural Language Processing, Computational Biology & Bioinformatics,
-#         Clinical Informatics, Epidemiology, Metabolism, Aging, Mental Health, Health Equity, Molecular Biology
+# fields: any of Machine Learning, NLP & LLM, Computational Biology & Bioinformatics,
+#         Health Informatics, Epidemiology, Metabolism, Aging, Mental Health, Health Equity, Molecular Biology
 # role:   optional highlight, e.g. "Co-first author" or "First author"
 # Optional: status, venue, award, links. † co-first author, * corresponding author.
 
 - title: Comparative Effectiveness of Combination Therapy with Pioglitazone and Semaglutide vs Monotherapy on Liver-related Outcomes in Patients with Type 2 Diabetes
   authors: Liu, J., et al.
   status: To be submitted
-  year: 2026
+  year: 2027
   fields: [Epidemiology, Metabolism]
   role: First author
 
@@ -22,7 +22,7 @@
   authors: Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [Natural Language Processing, Machine Learning, Clinical Informatics, Mental Health]
+  fields: [NLP & LLM, Machine Learning, Health Informatics, Mental Health]
   role: First author
 
 - title: Multi-omics Reveals Selective Mitochondrial Complex I Protein Loss and Ferroptosis-Associated Remodeling in Hyperoxic Acute Lung Injury
