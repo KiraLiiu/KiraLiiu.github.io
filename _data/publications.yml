@@ -1,6 +1,6 @@
 # Grouped by `year` on the Research page (newest first). Conference talks & posters live in conferences.yml.
-# fields: any of Machine Learning, Language Models, Computational Biology,
-#         Health Informatics, Epidemiology, Metabolism & Aging, Mental Health, Health Equity, Molecular Biology & Bioinformatics
+# fields: any of Machine Learning, Language Models, Computational Biology & Bioinformatics,
+#         Health Informatics, Epidemiology, Metabolism & Aging, Mental Health, Health Equity, Molecular Biology
 # role:   optional highlight, e.g. "Co-first author" or "First author"
 # Optional: status, venue, award, links. † co-first author, * corresponding author.
 
@@ -29,39 +29,39 @@
   authors: Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [Computational Biology, Metabolism & Aging]
+  fields: [Computational Biology & Bioinformatics, Metabolism & Aging]
   role: First author
 
 - title: Epigenetic Memory of Acute Amino Acid Restriction Is Linked to Persistent Beneficial Metabolic States
   authors: Calubag, M., Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [Computational Biology, Metabolism & Aging]
+  fields: [Computational Biology & Bioinformatics, Molecular Biology, Metabolism & Aging]
 
 - title: Octn2 Regulates Thermogenic Acylcarnitine Uptake in Brown Adipocytes
   authors: Walesewicz, H.†, Leach, C.†, Wu, F., Xu, S., Wade, G., James, I., Morhaus, M., Miles, H., Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [Molecular Biology & Bioinformatics, Computational Biology, Metabolism & Aging]
+  fields: [Molecular Biology, Metabolism & Aging]
 
 - title: Gαq Controls Organ Size and Developmental Timing in Drosophila
   authors: Unger, M., Velagala, V., Soundarrajan, D., Gazzo, D., Kumar, N., Flores, M., Liu, J., Li, J., Zartman, J.*
   venue: Cell Communication and Signaling 23(1), 457
   year: 2025
-  fields: [Molecular Biology & Bioinformatics, Computational Biology]
+  fields: [Molecular Biology]
   links: { DOI: "https://doi.org/10.1186/s12964-025-02449-9" }
 
 - title: "REmap: Software for RNA-Binding Protein Enrichment Analysis Based on Single-Cell Transcriptomic Data"
   authors: Hu, X., Liu, J., Wang, H.
   venue: China Patent CN120853674A
   year: 2025
-  fields: [Molecular Biology & Bioinformatics, Computational Biology]
+  fields: [Computational Biology & Bioinformatics]
 
 - title: Deciphering Regulatory Patterns in a Mouse Model of Hyperoxia-Induced Acute Lung Injury
   authors: Chen, Y.†, Liu, J.†, et al., Hu, X.*
   venue: PeerJ 12, e18069
   year: 2024
-  fields: [Molecular Biology & Bioinformatics, Computational Biology]
+  fields: [Computational Biology & Bioinformatics]
   role: Co-first author
   links: { DOI: "https://doi.org/10.7717/peerj.18069" }
 
@@ -77,5 +77,5 @@
   authors: Zhu, L., Liu, L., Wang, A., Liu, J., Huang, X., Zan, T.*
   venue: Matrix Biology 121, 1–21
   year: 2023
-  fields: [Molecular Biology & Bioinformatics, Computational Biology]
+  fields: [Molecular Biology]
   links: { DOI: "https://doi.org/10.1016/j.matbio.2023.05.001" }

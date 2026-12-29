@@ -198,13 +198,13 @@ main h3 { margin: 0 0 1.75rem; font-size: 1.75rem; font-weight: 400; }
 .tag.kind { color: var(--accent-ink); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .f-machine-learning { --c: var(--f-ml); }
 .f-language-models { --c: var(--f-nlp); }
-.f-computational-biology { --c: var(--f-compbio); }
+.f-computational-biology-bioinformatics { --c: var(--f-compbio); }
 .f-health-informatics { --c: var(--f-clin); }
 .f-epidemiology { --c: var(--f-epi); }
 .f-metabolism-aging { --c: var(--f-metab); }
 .f-mental-health { --c: var(--f-mental); }
 .f-health-equity { --c: var(--f-equity); }
-.f-molecular-biology-bioinformatics { --c: var(--f-molbio); }
+.f-molecular-biology { --c: var(--f-molbio); }
 .year-group { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--hair); }
 .yr { margin: 0; position: sticky; top: 2rem; align-self: start; font: italic 300 2.25rem/1 var(--serif); color: var(--line); }
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.9rem; }
