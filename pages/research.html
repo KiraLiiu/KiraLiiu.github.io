@@ -9,7 +9,9 @@ hue: 242
 {% assign fields = "" | split: "" %}
 {% for p in pubs %}{% assign fields = fields | concat: p.fields %}{% endfor %}
 {% for c in site.data.conferences %}{% assign fields = fields | concat: c.fields %}{% endfor %}
-{% assign fields = fields | uniq %}
+{% comment %} Filter buttons follow this order (biology, AI methods, health); fields not listed come last. {% endcomment %}
+{% assign order = "Molecular Biology|Computational Biology & Bioinformatics|Metabolism & Aging|Language Models|Machine Learning|Health Informatics|Epidemiology|Mental Health|Health Equity" | split: "|" %}
+{% assign ordered = order | concat: fields | uniq %}
 
 <section>
   <p class="eyebrow">Research</p>
@@ -42,7 +44,7 @@ hue: 242
   <p class="note">† co-first author · * corresponding author{% if site.scholar %} · <a href="{{ site.scholar }}">Google Scholar</a>{% endif %}</p>
   <div class="filters" role="group" aria-label="Filter publications and conferences by field">
     <button type="button" data-cat="All" aria-pressed="true">All</button>
-    {% for f in fields %}<button type="button" class="f-{{ f | slugify }}" data-cat="{{ f }}" aria-pressed="false">{{ f }}</button>{% endfor %}
+    {% for f in ordered %}{% if fields contains f %}<button type="button" class="f-{{ f | slugify }}" data-cat="{{ f }}" aria-pressed="false">{{ f }}</button>{% endif %}{% endfor %}
   </div>
 
   {% assign years = pubs | group_by: "year" | sort: "name" | reverse %}

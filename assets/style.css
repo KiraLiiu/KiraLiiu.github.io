@@ -15,16 +15,19 @@
   --rule: light-dark(oklch(91.5% .008 var(--hue)), oklch(22% .012 var(--hue)));
   --side: light-dark(oklch(62% .085 var(--hue)), oklch(31% .06 var(--hue)));
   --side-soft: light-dark(oklch(94% .025 var(--hue)), oklch(83% .04 var(--hue)));
-  /* field colors (labels, filter chips) */
-  --f-ml: light-dark(#3c4a8a, #a9b5ea);
-  --f-nlp: light-dark(#2d5f86, #9cc4e8);
-  --f-compbio: light-dark(#3f6b52, #9fd1b3);
-  --f-clin: light-dark(#9a4a43, #eba9a2);
-  --f-epi: light-dark(#8a6420, #e2c07c);
-  --f-metab: light-dark(#2f6a73, #96d0d8);
-  --f-mental: light-dark(#8c3d66, #e7a7c9);
-  --f-equity: light-dark(#5b6a2e, #c6d48e);
-  --f-molbio: light-dark(#7a5230, #dcb48e);
+  /* field colors (labels, filter chips): one hue family per area */
+  /* biology: green to teal */
+  --f-molbio: light-dark(oklch(45% .09 140), oklch(83% .08 140));
+  --f-compbio: light-dark(oklch(45% .09 165), oklch(83% .08 165));
+  --f-metab: light-dark(oklch(45% .09 195), oklch(83% .08 195));
+  /* AI methods: blue to violet */
+  --f-nlp: light-dark(oklch(45% .09 250), oklch(83% .08 250));
+  --f-ml: light-dark(oklch(45% .09 285), oklch(83% .08 285));
+  /* health & populations: amber to pink */
+  --f-clin: light-dark(oklch(45% .09 75), oklch(83% .08 75));
+  --f-epi: light-dark(oklch(45% .09 50), oklch(83% .08 50));
+  --f-mental: light-dark(oklch(45% .09 10), oklch(83% .08 10));
+  --f-equity: light-dark(oklch(45% .09 340), oklch(83% .08 340));
   --side-line: rgb(255 255 255 / .16);
   --sidebar-w: 21rem;
   --gutter: max(3.5rem, calc((100% - 52rem) / 2));
