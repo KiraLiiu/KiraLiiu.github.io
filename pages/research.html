@@ -8,6 +8,7 @@ hue: 242
 {% assign pubs = site.data.publications %}
 {% assign fields = "" | split: "" %}
 {% for p in pubs %}{% assign fields = fields | concat: p.fields %}{% endfor %}
+{% for c in site.data.conferences %}{% assign fields = fields | concat: c.fields %}{% endfor %}
 {% assign fields = fields | uniq %}
 
 <section>
@@ -39,7 +40,7 @@ hue: 242
 <section>
   <h3>Publications</h3>
   <p class="note">† co-first author · * corresponding author{% if site.scholar %} · <a href="{{ site.scholar }}">Google Scholar</a>{% endif %}</p>
-  <div class="filters" role="group" aria-label="Filter publications by field">
+  <div class="filters" role="group" aria-label="Filter publications and conferences by field">
     <button type="button" data-cat="All" aria-pressed="true">All</button>
     {% for f in fields %}<button type="button" class="f-{{ f | slugify }}" data-cat="{{ f }}" aria-pressed="false">{{ f }}</button>{% endfor %}
   </div>

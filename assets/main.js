@@ -182,14 +182,14 @@ function initPage() {
     io.observe(el)
   })
 
-  // Filter chips (Gallery, Publications): items carry data-cat="A|B|C"
+  // Filter chips (Gallery, Research incl. Conference): items carry data-cat="A|B|C"
   $$('.filters').forEach((bar) => {
-    const scope = bar.parentElement
+    const scope = bar.closest('main')
     const items = [...scope.querySelectorAll('[data-cat]')].filter((el) => el.tagName !== 'BUTTON')
     bar.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
       bar.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b))
       items.forEach((it) => { it.hidden = b.dataset.cat !== 'All' && !it.dataset.cat.split('|').includes(b.dataset.cat) })
-      scope.querySelectorAll('.year-group').forEach((g) => { g.hidden = !g.querySelector('[data-cat]:not([hidden])') })
+      scope.querySelectorAll('.year-group, #conference').forEach((g) => { g.hidden = !g.querySelector('[data-cat]:not([hidden])') })
       items.filter((it) => !it.hidden).forEach((it, n) => {
         it.style.setProperty('--i', Math.min(n, 8))
         it.classList.remove('in')

@@ -22,7 +22,6 @@
   --f-clin: light-dark(#9a4a43, #eba9a2);
   --f-epi: light-dark(#8a6420, #e2c07c);
   --f-metab: light-dark(#2f6a73, #96d0d8);
-  --f-aging: light-dark(#6e4a75, #d0aad6);
   --f-mental: light-dark(#8c3d66, #e7a7c9);
   --f-equity: light-dark(#5b6a2e, #c6d48e);
   --f-molbio: light-dark(#7a5230, #dcb48e);
@@ -199,14 +198,13 @@ main h3 { margin: 0 0 1.75rem; font-size: 1.75rem; font-weight: 400; }
 .tag.kind { color: var(--accent-ink); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .f-machine-learning { --c: var(--f-ml); }
 .f-language-models { --c: var(--f-nlp); }
-.f-computational-biology-bioinformatics { --c: var(--f-compbio); }
+.f-computational-biology { --c: var(--f-compbio); }
 .f-health-informatics { --c: var(--f-clin); }
 .f-epidemiology { --c: var(--f-epi); }
-.f-metabolism { --c: var(--f-metab); }
-.f-aging { --c: var(--f-aging); }
+.f-metabolism-aging { --c: var(--f-metab); }
 .f-mental-health { --c: var(--f-mental); }
 .f-health-equity { --c: var(--f-equity); }
-.f-molecular-biology { --c: var(--f-molbio); }
+.f-molecular-biology-bioinformatics { --c: var(--f-molbio); }
 .year-group { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--hair); }
 .yr { margin: 0; position: sticky; top: 2rem; align-self: start; font: italic 300 2.25rem/1 var(--serif); color: var(--line); }
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.9rem; }
@@ -292,7 +290,7 @@ h3 + .group { margin-top: 0; }
 .sets { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: 1.25rem; }
 .sets span { margin-right: .35rem; font-size: .72rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
 .credits { margin: 0 0 2.5rem; font-size: .78rem; line-height: 1.7; color: var(--muted); }
-.year-group[hidden] { display: none; }
+.year-group[hidden], .confs .pub[hidden] { display: none; }
 .gallery { columns: 3 10rem; column-gap: 1rem; }
 .gallery.mine { columns: 2 14rem; }
 .gallery-head { margin-bottom: .5rem; }
