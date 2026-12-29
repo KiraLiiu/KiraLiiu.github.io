@@ -10,7 +10,7 @@ hue: 242
 {% for p in pubs %}{% assign fields = fields | concat: p.fields %}{% endfor %}
 {% for c in site.data.conferences %}{% assign fields = fields | concat: c.fields %}{% endfor %}
 {% comment %} Filter buttons follow this order (biology, AI methods, health); fields not listed come last. {% endcomment %}
-{% assign order = "Molecular Biology|Computational Biology & Bioinformatics|Metabolism & Aging|Language Models|Machine Learning|Health Informatics|Epidemiology|Mental Health|Health Equity" | split: "|" %}
+{% assign order = "Molecular Biology|Computational Biology & Bioinformatics|Metabolism & Aging|Language Models|Machine Learning|Real-World Evidence|Health Informatics|Epidemiology|Mental Health|Health Equity" | split: "|" %}
 {% assign ordered = order | concat: fields | uniq %}
 
 <section>

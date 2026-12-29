@@ -1,6 +1,6 @@
 # Grouped by `year` on the Research page (newest first). Conference talks & posters live in conferences.yml.
 # fields: any of Machine Learning, Language Models, Computational Biology & Bioinformatics,
-#         Health Informatics, Epidemiology, Metabolism & Aging, Mental Health, Health Equity, Molecular Biology
+#         Real-World Evidence, Health Informatics, Epidemiology, Metabolism & Aging, Mental Health, Health Equity, Molecular Biology
 # role:   optional highlight, e.g. "Co-first author" or "First author"
 # Optional: status, venue, award, links. † co-first author, * corresponding author.
 
@@ -8,7 +8,7 @@
   authors: Liu, J., et al.
   status: To be submitted
   year: 2027
-  fields: [Epidemiology, Metabolism & Aging]
+  fields: [Real-World Evidence, Epidemiology, Metabolism & Aging]
   role: First author
 
 - title: "reDPC: Robust Clustering through Recurrent Density Peaks"

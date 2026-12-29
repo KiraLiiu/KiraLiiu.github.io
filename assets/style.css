@@ -23,7 +23,8 @@
   /* AI methods: blue to violet */
   --f-nlp: light-dark(oklch(45% .09 250), oklch(83% .08 250));
   --f-ml: light-dark(oklch(45% .09 285), oklch(83% .08 285));
-  /* health & populations: amber to pink */
+  /* health & populations: gold to pink */
+  --f-rwe: light-dark(oklch(45% .09 100), oklch(83% .08 100));
   --f-clin: light-dark(oklch(45% .09 75), oklch(83% .08 75));
   --f-epi: light-dark(oklch(45% .09 50), oklch(83% .08 50));
   --f-mental: light-dark(oklch(45% .09 10), oklch(83% .08 10));
@@ -202,6 +203,7 @@ main h3 { margin: 0 0 1.75rem; font-size: 1.75rem; font-weight: 400; }
 .f-machine-learning { --c: var(--f-ml); }
 .f-language-models { --c: var(--f-nlp); }
 .f-computational-biology-bioinformatics { --c: var(--f-compbio); }
+.f-real-world-evidence { --c: var(--f-rwe); }
 .f-health-informatics { --c: var(--f-clin); }
 .f-epidemiology { --c: var(--f-epi); }
 .f-metabolism-aging { --c: var(--f-metab); }
