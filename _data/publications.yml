@@ -1,5 +1,5 @@
 # Grouped by `year` on the Research page (newest first). Conference talks & posters live in conferences.yml.
-# fields: any of Machine Learning, NLP & LLM, Computational Biology & Bioinformatics,
+# fields: any of Machine Learning, Language Models, Computational Biology & Bioinformatics,
 #         Health Informatics, Epidemiology, Metabolism, Aging, Mental Health, Health Equity, Molecular Biology
 # role:   optional highlight, e.g. "Co-first author" or "First author"
 # Optional: status, venue, award, links. † co-first author, * corresponding author.
@@ -22,7 +22,7 @@
   authors: Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [NLP & LLM, Machine Learning, Health Informatics, Mental Health]
+  fields: [Language Models, Machine Learning, Health Informatics, Mental Health]
   role: First author
 
 - title: Multi-omics Reveals Selective Mitochondrial Complex I Protein Loss and Ferroptosis-Associated Remodeling in Hyperoxic Acute Lung Injury
@@ -42,7 +42,7 @@
   authors: Walesewicz, H.†, Leach, C.†, Wu, F., Xu, S., Wade, G., James, I., Morhaus, M., Miles, H., Liu, J., et al.
   status: Under review
   year: 2026
-  fields: [Computational Biology & Bioinformatics, Metabolism]
+  fields: [Molecular Biology, Metabolism]
 
 - title: Gαq Controls Organ Size and Developmental Timing in Drosophila
   authors: Unger, M., Velagala, V., Soundarrajan, D., Gazzo, D., Kumar, N., Flores, M., Liu, J., Li, J., Zartman, J.*

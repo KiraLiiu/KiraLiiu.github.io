@@ -198,7 +198,7 @@ main h3 { margin: 0 0 1.75rem; font-size: 1.75rem; font-weight: 400; }
 .tag.role-co-first-author { color: var(--accent-ink); background: none; box-shadow: inset 0 0 0 1px var(--accent); }
 .tag.kind { color: var(--accent-ink); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .f-machine-learning { --c: var(--f-ml); }
-.f-nlp-llm { --c: var(--f-nlp); }
+.f-language-models { --c: var(--f-nlp); }
 .f-computational-biology-bioinformatics { --c: var(--f-compbio); }
 .f-health-informatics { --c: var(--f-clin); }
 .f-epidemiology { --c: var(--f-epi); }
