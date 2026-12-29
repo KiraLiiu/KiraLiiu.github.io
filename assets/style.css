@@ -250,7 +250,6 @@ main .instruments h3 { margin: 0 0 1rem; }
 .ensembles .role { font: 600 .68rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink); }
 .instruments .note { margin: 0; font: italic 1rem var(--serif); color: var(--heading); }
 .edu strong { font-family: var(--serif); font-size: 1.15rem; color: var(--heading); }
-.edu small { display: inline-block; font: 400 .85rem var(--sans); color: var(--muted); }
 .resources li { grid-template-columns: 1fr; }
 .group { margin: 2rem 0 .5rem; font: 600 .75rem var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent-ink); }
 h3 + .group { margin-top: 0; }
