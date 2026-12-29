@@ -2,13 +2,18 @@ education:
   - when: 2026 –
     school: University of Florida
     degree: Ph.D. in Biomedical Informatics
-    detail: Department of Health Outcomes and Biomedical Informatics, College of Medicine
+    college: College of Medicine
+    department: Department of Health Outcomes and Biomedical Informatics
   - when: 2025 – 2026
     school: Northwestern University
     degree: M.Sc. in Quantitative & Systems Biology
+    college: McCormick School of Engineering
+    department: Department of Engineering Sciences and Applied Mathematics
   - when: 2020 – 2024
     school: Shanghai Jiao Tong University
     degree: B.Sc. in Clinical Nutrition and Public Health
+    college: School of Medicine, College of Health Science and Technology
+    department: Department of Clinical Nutrition
 
 experience:
   - when: Jun 2025 – Jun 2026
